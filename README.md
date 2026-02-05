@@ -8,9 +8,13 @@ git clone https://github.com/chiaramicheletti/IndentAtlas.git
 Install dependencies:
 pip install -r requirements.txt
 
-## Usage
+## Quick start
+Launch the GUI:
 python indentatlas.py
 
 ## Citation
 If you use IndentAtlas in your research, please cite:
 [manuscript currently under review]
+
+## Licence
+IndentAtlas is licensed under the GNU General Public License v3.0
