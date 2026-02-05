@@ -3,7 +3,7 @@ Python-based GUI for better interpretation, processing, analysis, and visualizat
 
 ## Installation
 Clone the repository:
-git clone https://github.com/USERNAME/IndentAtlas.git
+git clone https://github.com/chiaramicheletti/IndentAtlas.git
 
 Install dependencies:
 pip install -r requirements.txt
