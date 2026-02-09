@@ -1,7 +1,10 @@
 Tue Jul 22 22:05:15 2025
 
-Number of Points = 1000
-Depth (nm)	Load (µN)	Time (s)	Disp. Voltage(V)	Force Voltage(V)0.000000	0.029140	0.000000	0.000021	0.045137
+
+Number of Points = 1000
+
+Depth (nm)	Load (ÂµN)	Time (s)	Disp. Voltage(V)	Force Voltage(V)
+0.000000	0.029140	0.000000	0.000021	0.045137
 -0.077702	0.043547	0.005005	0.000034	0.045162
 -0.575598	0.134995	0.010010	0.000127	0.045175
 -0.458967	0.113001	0.015014	0.000105	0.045182
