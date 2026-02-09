@@ -11,6 +11,7 @@ pip install -r requirements.txt
 ## Quick start
 Launch the GUI: indentatlas.py
 
+## Formatting requirements for input data
 The following examples are provided:
 
 - ExampleSummaryTXT: required formatting of summary data (E,H) for map plotting and analysis in *.txt format
