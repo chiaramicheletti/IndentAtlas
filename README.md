@@ -22,7 +22,7 @@ The following examples are provided:
   
 ## Citation
 If you use IndentAtlas in your research, please cite:
-[manuscript currently under review]
+https://doi.org/10.1016/j.mex.2026.103947
 
 ## Licence
 IndentAtlas is licensed under the GNU General Public License v3.0
